@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9f3ed"/><stop offset="1" stop-color="#75c6b8"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#174c50" stroke-opacity=".10" stroke-width="2"/></pattern>
+</defs>
+<rect width="600" height="900" fill="url(#bg)"/><rect width="600" height="900" fill="url(#grid)"/>
+<rect x="35" y="35" width="530" height="830" rx="8" fill="none" stroke="#174c50" stroke-width="5"/>
+<text x="70" y="115" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="5" fill="#174c50">HENRY MANAMPIRING</text>
+<text x="70" y="290" font-family="Arial,sans-serif" font-size="76" font-weight="900" fill="#164d50">FILOSOFI</text>
+<text x="70" y="380" font-family="Arial,sans-serif" font-size="96" font-weight="900" fill="#164d50">TERAS</text>
+<text x="73" y="430" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="1.5" fill="#285d5c">FILSAFAT STOISISME UNTUK</text>
+<text x="73" y="463" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="1.5" fill="#285d5c">MENTAL TANGGUH MASA KINI</text>
+<circle cx="300" cy="665" r="150" fill="#e8c94e"/>
+<circle cx="300" cy="665" r="118" fill="#f4e9bd"/>
+<path d="M185 700 Q220 610 270 675 Q315 585 365 675 Q405 625 430 710" fill="none" stroke="#285d5c" stroke-width="20" stroke-linecap="round"/>
+<circle cx="245" cy="620" r="25" fill="#285d5c"/><circle cx="350" cy="615" r="25" fill="#285d5c"/>
+<path d="M215 755 Q300 800 385 755" fill="none" stroke="#285d5c" stroke-width="12" stroke-linecap="round"/>
+<text x="300" y="835" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#174c50">NEOLIBRARY COLLECTION</text>
+</svg>

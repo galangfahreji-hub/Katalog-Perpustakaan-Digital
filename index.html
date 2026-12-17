@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Katalog Perpustakaan Digital - temukan dan pinjam buku favoritmu.">
+  <title>NEOLIBRARY | Katalog Perpustakaan Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#beranda"><span class="brand-mark">N</span><span>NEO<span class="accent">LIBRARY</span><small>DIGITAL KNOWLEDGE HUB</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="mainNav">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#katalog" class="nav-link">Katalog Buku</a>
+      <a href="#peminjaman" class="nav-link">Peminjaman</a>
+      <a href="#tentang" class="nav-link">Tentang</a>
+    </nav>
+    <a class="top-cta" href="#katalog">Jelajahi Buku <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="beranda">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DIGITAL LIBRARY SYSTEM <span class="eyebrow-line"></span></div>
+        <h1>Knowledge is<br>your <span class="gradient-text">superpower.</span></h1>
+        <p>Temukan wawasan baru, jelajahi ribuan ide, dan mulai perjalanan belajarmu melalui koleksi buku pilihan.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#katalog">Jelajahi Katalog <span>→</span></a><a class="text-link" href="#tentang">Kenali NeoLibrary <span>↗</span></a></div>
+        <div class="hero-stats">
+          <div><strong id="heroBookCount">--</strong><span>Koleksi Buku</span></div>
+          <div><strong>05</strong><span>Kategori</span></div>
+          <div><strong>24/7</strong><span>Akses Digital</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-glow"></div>
+        <div class="floating-tag tag-top">✦ EXPLORE IDEAS</div>
+        <div class="book-stack">
+          <div class="book book-back"><span>DESIGN<br>THE FUTURE</span><small>VOL. 02</small></div>
+          <div class="book book-mid"><span>THINK<br>BEYOND</span><small>KNOWLEDGE SERIES</small></div>
+          <div class="book book-front"><span>THE ART OF<br>LEARNING</span><small>NEO EDITION · 2026</small></div>
+        </div>
+        <div class="floating-tag tag-bottom"><span class="tag-dot"></span> YOUR NEXT CHAPTER STARTS HERE</div>
+        <div class="hero-cross cross-one">＋</div><div class="hero-cross cross-two">✳</div>
+      </div>
+    </section>
+
+    <section class="section-wrap catalog-section" id="katalog">
+      <div class="section-heading">
+        <div><div class="eyebrow">CURATED COLLECTION</div><h2>Jelajahi <span class="gradient-text">Koleksi Buku</span></h2><p>Pilih buku yang sesuai dengan minat dan kebutuhan belajarmu.</p></div>
+        <div class="catalog-count"><strong id="catalogCount">0</strong><span>BUKU TERSEDIA</span></div>
+      </div>
+      <div class="catalog-tools">
+        <div class="search-box"><span>⌕</span><input type="search" id="searchInput" placeholder="Cari judul, penulis, atau kata kunci..." aria-label="Cari buku"></div>
+        <select id="categoryFilter" aria-label="Filter kategori"><option value="Semua">Semua Kategori</option></select>
+        <button class="filter-reset" id="resetFilter">Reset ↺</button>
+      </div>
+      <div class="status-line"><span class="status-dot"></span><span id="loadStatus">Menyiapkan katalog...</span></div>
+      <div class="book-grid" id="bookGrid"><div class="loading-card">Memuat koleksi buku...</div></div>
+      <p class="empty-state" id="emptyState" hidden>Buku tidak ditemukan. Coba kata kunci atau kategori lainnya.</p>
+    </section>
+
+    <section class="borrow-section" id="peminjaman">
+      <div class="section-wrap borrow-layout">
+        <div class="borrow-intro">
+          <div class="eyebrow">BOOK BORROWING</div><h2>Mulai petualangan<br><span class="gradient-text">membacamu.</span></h2>
+          <p>Isi formulir peminjaman untuk mencatat buku yang ingin kamu baca. Sistem ini merupakan simulasi pengelolaan peminjaman perpustakaan.</p>
+          <div class="borrow-note"><span>✦</span><div><strong>Informasi Peminjaman</strong><small>Pastikan data diri dan pilihan buku sudah benar sebelum mengirim formulir.</small></div></div>
+        </div>
+        <form class="borrow-form" id="borrowForm" novalidate>
+          <div class="form-top"><span>FORM  /  001</span><span class="form-indicator">● SIMULATION</span></div>
+          <h3>Formulir Peminjaman</h3><p class="form-subtitle">Lengkapi informasi berikut.</p>
+          <div class="form-row">
+            <div class="field"><label for="borrowerName">Nama Lengkap <b>*</b></label><input id="borrowerName" name="name" type="text" placeholder="Masukkan nama lengkap" required minlength="3"></div>
+            <div class="field"><label for="borrowerEmail">Email <b>*</b></label><input id="borrowerEmail" name="email" type="email" placeholder="nama@email.com" required></div>
+          </div>
+          <div class="field"><label for="borrowerPhone">Nomor Telepon <b>*</b></label><input id="borrowerPhone" name="phone" type="tel" placeholder="08xxxxxxxxxx" required></div>
+          <div class="field"><label for="bookSelect">Pilih Buku <b>*</b></label><select id="bookSelect" name="book" required><option value="">Pilih buku yang ingin dipinjam</option></select></div>
+          <div class="form-row">
+            <div class="field"><label for="borrowDate">Tanggal Pinjam <b>*</b></label><input id="borrowDate" name="date" type="date" required></div>
+            <div class="field"><label for="borrowDuration">Durasi</label><select id="borrowDuration"><option value="7 hari">7 hari</option><option value="14 hari">14 hari</option><option value="21 hari">21 hari</option></select></div>
+          </div>
+          <div class="field"><label for="borrowNote">Catatan <span class="optional">(opsional)</span></label><textarea id="borrowNote" rows="3" placeholder="Tambahkan catatan jika diperlukan..."></textarea></div>
+          <button class="button button-primary submit-button" type="submit">Kirim Peminjaman <span>→</span></button>
+          <p class="form-message" id="formMessage" role="status"></p>
+          <small class="privacy-note">Data tersimpan secara lokal pada browser ini.</small>
+        </form>
+      </div>
+    </section>
+
+    <section class="section-wrap records-section">
+      <div class="section-heading records-heading"><div><div class="eyebrow">BORROWING RECORDS</div><h2>Data <span class="gradient-text">Peminjaman</span></h2><p>Daftar pengajuan peminjaman yang tersimpan pada perangkat ini.</p></div><div class="record-total"><strong id="recordTotal">0</strong><span>TOTAL DATA</span></div></div>
+      <div class="table-shell"><table><thead><tr><th>PEMINJAM</th><th>BUKU</th><th>TANGGAL</th><th>DURASI</th><th>AKSI</th></tr></thead><tbody id="borrowTable"><tr><td colspan="5" class="table-empty">Belum ada data peminjaman.</td></tr></tbody></table></div>
+    </section>
+
+    <section class="about-section" id="tentang"><div class="section-wrap about-inner"><div><div class="eyebrow">ABOUT THE PLATFORM</div><h2>Ruang digital untuk<br><span class="gradient-text">pikiran yang terus tumbuh.</span></h2></div><p>NeoLibrary adalah website katalog perpustakaan digital yang dirancang untuk membantu pengguna mencari informasi buku, mengenal koleksi berdasarkan kategori, dan melakukan simulasi peminjaman secara sederhana.</p></div></section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand" href="#beranda"><span class="brand-mark">N</span><span>NEO<span class="accent">LIBRARY</span><small>DIGITAL KNOWLEDGE HUB</small></span></a><p>© 2026 NeoLibrary. Digital space for curious minds.</p><a href="#beranda">Kembali ke atas ↑</a></div></footer>
+
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true"><div class="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Tutup">×</button><div id="modalContent"></div></div></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  
+<div class="meteor meteor-1"></div>
+<div class="meteor meteor-2"></div>
+<div class="meteor meteor-3"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
