@@ -65,7 +65,7 @@ katalog-perpustakaan-digital/
 ## Dokumentasi
 - Screenshot website: ![Screenshot Website](assets/screenshot_website.png)
 - Link GitHub Repository: https://github.com/galangfahreji-hub/Katalog-Perpustakaan-Digital.git
-- Link website GitHub Pages: **[Tambahkan URL jika sudah dipublikasikan]**
+- Link website GitHub Pages: https://galangfahreji-hub.github.io/Katalog-Perpustakaan-Digital/
 - Link video tutorial: https://youtu.be/ATPtaQRBC-Q
 
 ## Catatan Pengumpulan
