@@ -63,7 +63,7 @@ katalog-perpustakaan-digital/
 - **LocalStorage:** menyimpan data peminjaman agar tetap tersedia setelah halaman dimuat ulang.
 
 ## Dokumentasi
-- Screenshot website: ![Screenshot Website](asset/screenshot_website.PNG)
+- Screenshot website: ![Screenshot Website](assets/screenshot_website.PNG)
 - Link GitHub Repository: **[Tambahkan URL repository]**
 - Link website GitHub Pages: **[Tambahkan URL jika sudah dipublikasikan]**
 - Link video tutorial: https://youtu.be/ATPtaQRBC-Q
